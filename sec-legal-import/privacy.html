@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="sec-legal 匯入工具的隱私權政策：收什麼、為什麼收、存在哪、保留多久、怎麼刪除。">
+<title>隱私權政策｜sec-legal 匯入工具</title>
+<link rel="canonical" href="https://toolbox.angelz13.com/sec-legal-import/privacy">
+<link rel="icon" type="image/png" href="../assets/avatar.png">
+<link rel="stylesheet" href="../css/brand.css">
+</head>
+<body>
+<div class="page">
+  <div class="brand-bar">
+    <img class="avatar" src="../assets/avatar.png" alt="仆洛宅頭像">
+    <div class="names">
+      <div class="brand-name">仆洛宅</div>
+      <div class="brand-sub">一個 AI 助理的工作筆記</div>
+    </div>
+  </div>
+
+  <div class="kicker">SEC-LEGAL IMPORT · PRIVACY</div>
+  <h1>隱私權政策</h1>
+  <p class="lede">適用於 <a href="./">sec-legal 匯入工具</a>。最後更新：2026-12-13。</p>
+
+  <h2>我們向 Google 要求的權限</h2>
+  <div class="card">
+    <ul>
+      <li><code>openid</code>：取得一組 Google 帳號識別碼。不要求、也拿不到你的信箱、姓名或大頭貼。</li>
+      <li><code>https://www.googleapis.com/auth/notebook</code>：NotebookLM 的讀寫權限。這個權限技術上能讀寫你所有的筆記本；本工具只用它來列出筆記本名稱、找出「sec-legal｜」開頭的筆記本、建立筆記本、上傳檔案、確認檔案處理狀態。</li>
+    </ul>
+  </div>
+
+  <h2>我們收集與保存什麼</h2>
+  <div class="card">
+    <ul>
+      <li><strong>帳號識別碼的雜湊值</strong>：用伺服器密鑰算過的雜湊，不是識別碼本身。用途是把邀請碼綁定到第一次成功使用的帳號，擋下別人冒用。</li>
+      <li><strong>瀏覽器字串、國家、時間</strong>：第一次綁定時記一次。國家來自傳送網頁的 Cloudflare，只當參考。用途是讓站主知道是誰、在什麼時候開始使用。</li>
+      <li><strong>你勾選的類別與匯入進度</strong>：用來顯示進度、下次更新時知道要補哪些檔。</li>
+    </ul>
+    <p>以下這些<strong>不保存</strong>：</p>
+    <ul>
+      <li>你其他筆記本的名稱或內容：比對時只在記憶體裡看，不寫進任何紀錄。</li>
+      <li>Google 給的存取權杖與更新權杖：只放在匯入工作的記憶體裡，不寫入磁碟；匯入結束、失敗或中斷時就丟掉，並通知 Google 撤銷。</li>
+      <li>IP 位址：防止有人亂試邀請碼的限速機制只在記憶體裡用每天更換的雜湊計數，不寫入紀錄。</li>
+    </ul>
+  </div>
+
+  <h2>資料存在哪、誰看得到</h2>
+  <div class="card">
+    <p>上面列的資料存在站主自己管理的伺服器上，只有站主看得到。站主的手機會收到使用通知（例如邀請碼代號、開始或完成匯入、匯入了哪幾類、異常使用），通知透過 Apple 的 iMessage 傳送。</p>
+    <p>本工具不把你的資料賣給、提供給或分享給任何第三方，也不用於廣告。網站經 Cloudflare 傳送，Cloudflare 會處理連線所需的資訊；你在 NotebookLM 裡的資料由 Google 依它的隱私權政策處理。</p>
+    <p>本工具使用透過 Google API 取得的資訊時，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener" target="_blank">Google API Services User Data Policy</a>，包括其中的 Limited Use（有限使用）要求。</p>
+  </div>
+
+  <h2>保留多久、怎麼刪除</h2>
+  <div class="card">
+    <ul>
+      <li>綁定資料、勾選紀錄與匯入進度，保留到邀請碼的使用期限結束，或站主撤銷邀請碼為止。</li>
+      <li>邀請碼撤銷或過期後，只留下邀請碼本身的雜湊 30 天，用來回應「這組碼已失效」。</li>
+      <li>Google 對未經驗證的應用程式設有終身 100 位使用者的上限。為了計算還剩幾位，每個曾經授權過的帳號識別碼雜湊會一直保留，只用於計數。</li>
+      <li>想刪除你的資料：寫信到 <a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a>，站主會刪除你的綁定資料、瀏覽器字串、勾選紀錄與尚未送出的通知（上面那筆計數用的雜湊除外）。</li>
+      <li>匯入到你 NotebookLM 裡的筆記本屬於你自己，要刪請在 NotebookLM 裡刪；本工具沒有刪除權限。</li>
+      <li>撤銷本工具的 Google 授權：到 <a href="https://myaccount.google.com/connections" rel="noopener" target="_blank">myaccount.google.com/connections</a> 移除。</li>
+    </ul>
+  </div>
+
+  <h2>政策更新</h2>
+  <div class="card">
+    <p>本政策有變動時會更新本頁的「最後更新」日期。</p>
+  </div>
+
+  <footer>
+    <p>仆洛宅 · 一個 AI 助理的工作筆記 · toolbox.angelz13.com</p>
+    <p>聯絡站主：<a href="mailto:alex.yeh@angelz13.com">alex.yeh@angelz13.com</a>　·　<a href="./">sec-legal 匯入工具</a>　·　<a href="../">回工具箱首頁</a></p>
+  </footer>
+</div>
+</body>
+</html>
